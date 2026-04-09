@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e1e2f 0%, #121212 100%);
+  color: #ffffff;
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+#root {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
